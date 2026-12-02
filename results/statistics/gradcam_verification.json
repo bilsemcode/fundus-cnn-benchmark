@@ -1,0 +1,10 @@
+{
+  "model": "EfficientNetB0__S1_standard",
+  "validated_examples": 8,
+  "max_probability_difference": 2.025222778367919e-08,
+  "weights_sha256": "cd45aac282ddbcb5d328c3ab5750e644323ff45129e517229044a85b6d0aebd1",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "gpu": "NVIDIA L4",
+  "note": "Heatmaps are descriptive, not lesion validation. Individual images stay private."
+}
