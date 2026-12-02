@@ -1,0 +1,73 @@
+{
+  "protocol": "final_v1",
+  "cv_config_sha256": "7cab16bddc41796459f1fc4a9f63bcd041c7c83500f930954d1d5cf7351672c6",
+  "split_sha256": "a417fdb42d0d80bb1397750c515145fb9e0c0588a2b1121247ae12913f852bcd",
+  "archive_sha256": "d7e4813a92277334e46c6bf64e433ba68498e24760369c5fcb264a4ac741d992",
+  "seed": 2029,
+  "epoch_rule": "median of best validation epochs across three folds; zero fine-tuning if head selected",
+  "plan": {
+    "MobileNetV2__S1_standard": {
+      "head_epochs": 5,
+      "fine_tune_epochs": 10
+    },
+    "EfficientNetB0__S1_standard": {
+      "head_epochs": 5,
+      "fine_tune_epochs": 13
+    },
+    "ResNet50__S1_standard": {
+      "head_epochs": 4,
+      "fine_tune_epochs": 3
+    },
+    "MobileNetV2__S2_median_clahe": {
+      "head_epochs": 3,
+      "fine_tune_epochs": 5
+    },
+    "EfficientNetB0__S2_median_clahe": {
+      "head_epochs": 4,
+      "fine_tune_epochs": 12
+    },
+    "ResNet50__S2_median_clahe": {
+      "head_epochs": 5,
+      "fine_tune_epochs": 2
+    }
+  },
+  "test_access": "after all six final models have been trained and saved",
+  "primary_selection": "mean cross-validation macro F1",
+  "primary_cv_condition": "EfficientNetB0__S1_standard",
+  "bootstrap_seed": 2026,
+  "bootstrap_group_resamples": 2000,
+  "cv_config": {
+    "protocol": "cv_v1",
+    "split_sha256": "a417fdb42d0d80bb1397750c515145fb9e0c0588a2b1121247ae12913f852bcd",
+    "archive_sha256": "d7e4813a92277334e46c6bf64e433ba68498e24760369c5fcb264a4ac741d992",
+    "classes": [
+      "cataract",
+      "diabetic_retinopathy",
+      "glaucoma",
+      "normal"
+    ],
+    "models": [
+      "MobileNetV2",
+      "EfficientNetB0",
+      "ResNet50"
+    ],
+    "scenarios": [
+      "S1_standard",
+      "S2_median_clahe"
+    ],
+    "size": 224,
+    "batch": 32,
+    "head_epochs": 5,
+    "fine_tune_epochs": 15,
+    "head_lr": 0.001,
+    "fine_tune_lr": 1e-05,
+    "patience": 4,
+    "seed_by_fold": "2026 + fold",
+    "preprocessing": "PIL EXIF transpose RGB bilinear resize; S2 median3 and CLAHE L, 2.0, 8x8",
+    "augmentation": "horizontal flip, rotation 10 degrees, brightness 0.08",
+    "precision": "mixed_float16; float32 output",
+    "weights": "ImageNet",
+    "fine_tuning": "all backbone layers except BatchNormalization; backbone inference mode",
+    "selection": "minimum validation loss across both phases"
+  }
+}
