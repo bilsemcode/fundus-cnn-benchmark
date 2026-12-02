@@ -1,0 +1,80 @@
+{
+  "dataset": "gunavenkatdoddi/eye-diseases-classification",
+  "kaggle_version": null,
+  "archive_sha256": "d7e4813a92277334e46c6bf64e433ba68498e24760369c5fcb264a4ac741d992",
+  "audit_utc": "2026-11-22T03:16:37.391444+00:00",
+  "all_image_files": 4217,
+  "recognized_valid_images": 4217,
+  "decode_errors": 0,
+  "unknown_label_images": 0,
+  "other_files": 0,
+  "class_counts": [
+    {
+      "label": "cataract",
+      "reported_in_literature": 1038,
+      "observed_total": 1038,
+      "valid_images": 1038,
+      "difference_from_reported": 0
+    },
+    {
+      "label": "diabetic_retinopathy",
+      "reported_in_literature": 1098,
+      "observed_total": 1098,
+      "valid_images": 1098,
+      "difference_from_reported": 0
+    },
+    {
+      "label": "glaucoma",
+      "reported_in_literature": 1007,
+      "observed_total": 1007,
+      "valid_images": 1007,
+      "difference_from_reported": 0
+    },
+    {
+      "label": "normal",
+      "reported_in_literature": 1074,
+      "observed_total": 1074,
+      "valid_images": 1074,
+      "difference_from_reported": 0
+    }
+  ],
+  "file_duplicate_groups": 2,
+  "pixel_duplicate_groups": 2,
+  "exact_conflicting_label_groups": 4,
+  "near_duplicate_candidate_pairs": 937,
+  "near_duplicate_cross_label_pairs": 334,
+  "image_dimensions_summary": {
+    "width": {
+      "count": 4217.0,
+      "mean": 532.86,
+      "std": 462.66,
+      "min": 256.0,
+      "25%": 256.0,
+      "50%": 512.0,
+      "75%": 512.0,
+      "max": 2592.0
+    },
+    "height": {
+      "count": 4217.0,
+      "mean": 492.55,
+      "std": 291.39,
+      "min": 256.0,
+      "25%": 256.0,
+      "50%": 512.0,
+      "75%": 512.0,
+      "max": 1728.0
+    }
+  },
+  "software": {
+    "kagglehub": "1.0.3",
+    "Pillow": "11.3.0",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0",
+    "python": "3.13.18"
+  },
+  "patient_level_split_verified": false,
+  "license_verified": false,
+  "status": "AUDIT_READY_FOR_REVIEW — Bölme ve eğitim henüz yapılmadı."
+}
