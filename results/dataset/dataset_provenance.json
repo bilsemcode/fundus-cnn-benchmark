@@ -1,0 +1,12 @@
+{
+  "handle": "gunavenkatdoddi/eye-diseases-classification",
+  "source_url": "https://www.kaggle.com/datasets/gunavenkatdoddi/eye-diseases-classification",
+  "downloaded_utc": "2026-11-22T03:14:31.368035+00:00",
+  "kaggle_version": null,
+  "archive_sha256": "d7e4813a92277334e46c6bf64e433ba68498e24760369c5fcb264a4ac741d992",
+  "archive_bytes": 771181101,
+  "file_count": 4217,
+  "kagglehub_version": "1.0.3",
+  "license_status": "Kaggle sayfası ve özgün kaynak koşulları ayrıca doğrulanacak",
+  "source_note": "KaggleHub ile indirilen dosyalardan oluşturulmuş yerel ZIP; orijinal dosya adları korunmuştur."
+}
