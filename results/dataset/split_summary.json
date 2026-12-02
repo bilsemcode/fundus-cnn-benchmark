@@ -1,0 +1,69 @@
+{
+  "protocol_version": "split_v1",
+  "dataset_archive_sha256": "d7e4813a92277334e46c6bf64e433ba68498e24760369c5fcb264a4ac741d992",
+  "split_manifest_sha256": "a417fdb42d0d80bb1397750c515145fb9e0c0588a2b1121247ae12913f852bcd",
+  "original_count": 4217,
+  "eligible_count": 4213,
+  "excluded_count": 4,
+  "excluded_reasons": {
+    "exact_label_conflict": 4
+  },
+  "development_count": 3347,
+  "test_count": 866,
+  "test_fraction": 0.20555423688582958,
+  "class_counts": {
+    "cataract": {
+      "development": 812,
+      "test": 224,
+      "total": 1036
+    },
+    "diabetic_retinopathy": {
+      "development": 880,
+      "test": 218,
+      "total": 1098
+    },
+    "glaucoma": {
+      "development": 796,
+      "test": 209,
+      "total": 1005
+    },
+    "normal": {
+      "development": 859,
+      "test": 215,
+      "total": 1074
+    }
+  },
+  "cv_validation_counts": {
+    "cataract": {
+      "fold_0": 283,
+      "fold_1": 266,
+      "fold_2": 263
+    },
+    "diabetic_retinopathy": {
+      "fold_0": 340,
+      "fold_1": 284,
+      "fold_2": 256
+    },
+    "glaucoma": {
+      "fold_0": 272,
+      "fold_1": 271,
+      "fold_2": 253
+    },
+    "normal": {
+      "fold_0": 235,
+      "fold_1": 363,
+      "fold_2": 261
+    }
+  },
+  "group_count": 2320,
+  "largest_group": 168,
+  "cross_split_near_duplicate_candidate_pairs": 0,
+  "cross_split_group_overlap": 0,
+  "patient_level_split_verified": false,
+  "grouping": "exact hashes, pHash candidates <=4, conservative numeric left/right filename prefixes",
+  "test_split_seed": 43,
+  "test_split_fold": 1,
+  "cv_seed": 47,
+  "scikit_learn_version": "1.6.1",
+  "saved_utc": "2026-11-22T03:25:20.072636+00:00"
+}
